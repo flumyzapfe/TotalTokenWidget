@@ -1,0 +1,15 @@
+{
+  "refreshSeconds": 5,
+  "rotation": 0,
+  "topmost": false,
+
+  "accentColor": "#FF2A1A",
+  "textColor": "#FFFFFF",
+  "dimColor": "#9A3F37",
+  "showLive": true,
+  "shine": true,
+  "pixelShift": true,
+
+  "startingTotal": 0,
+  "lmStudio": { "logFolder": "" }
+}

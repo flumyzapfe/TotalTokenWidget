@@ -1,0 +1,6 @@
+# personal data TTW creates at runtime
+state.json
+state.json.tmp
+state.broken-*.json
+ttw.log
+ttw.old.log
